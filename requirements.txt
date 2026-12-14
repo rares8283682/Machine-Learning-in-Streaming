@@ -1,0 +1,6 @@
+pyspark
+kafka-python-ng
+scikit-learn
+pandas
+numpy
+joblib
